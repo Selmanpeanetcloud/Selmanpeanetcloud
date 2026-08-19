@@ -1,16 +1,27 @@
-## Hi there 👋
+## Selman 👋
 
-<!--
-**Selmanpeanetcloud/Selmanpeanetcloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineering student at **Bahçeşehir University**, building intelligent digital products and modern software solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Featured Project: peanet
+- **[peanet.online](https://peanet.online):** A modern digital restaurant ordering and payment platform transforming dining experiences.
+
+---
+
+### 🚀 What I'm Focused On
+- 🤖 **Artificial Intelligence & Systems:** Machine learning algorithms, low-level architecture, and data pipelines.
+- 💻 **Software Development:** Building efficient applications with **C++** and **Python**.
+- 🗄️ **Backend & Automation:** Database design, security (Supabase/RLS), and workflow automation (n8n).
+- 🎨 **Creative Tech:** 3D asset workflows in **Blender** & motion graphics in **After Effects**.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, C++, C, SQL
+- **Ecosystem:** Supabase, Git/GitHub, VS Code, n8n
+- **Design & 3D:** Blender, Adobe After Effects
+
+---
+
+📫 **Connect with me:** [Email](mailto:selman@peanet.online)
